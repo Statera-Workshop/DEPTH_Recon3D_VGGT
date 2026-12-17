@@ -1,0 +1,33 @@
+{
+  "model": "depth_vggt",
+  "group": "DEPTH",
+  "stage": "S-infer",
+  "metric": "delta1_medscaled_KITTI5k",
+  "value": 0.8679028545966264,
+  "baseline": null,
+  "criteria": {
+    "metric_min": 0.3848
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-17 18:23:07",
+  "extra": {
+    "item": "VGGT",
+    "hf": "facebook/VGGT-1B",
+    "split": "all image_2",
+    "images": 200,
+    "invalid_images": 0,
+    "inverted_images": 0,
+    "sec_per_image": 0.129,
+    "absrel": 0.1164,
+    "d1": 0.8679,
+    "const_d1": 0.2848,
+    "peak_vram_gb": 6.58,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.166,
+  "end": "2026-12-17 18:33:05"
+}
