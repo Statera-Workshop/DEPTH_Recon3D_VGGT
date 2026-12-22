@@ -117,7 +117,7 @@ def be_moge(hf, dev):
     except ImportError:
         from moge.model.v1 import MoGeModel
     m, err = None, None
-    for rid in [hf, "Ruicheng/moge-2-vitl-normal", "Ruicheng/moge-2-vitl", "Ruicheng/moge-2-vitb-normal", "Ruicheng/moge-vitl"]:
+    for rid in [hf, "microsoft/moge-2-vitl-normal", "microsoft/moge-2-vitl", "microsoft/moge-2-vitb-normal"]:   # Ruicheng/* emptied (moved to microsoft/, weights CC BY-NC-SA 4.0)
         try:
             m = MoGeModel.from_pretrained(rid).to(dev).eval()
             print("MoGe weights:", rid)
